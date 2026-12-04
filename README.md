@@ -1,43 +1,35 @@
-# Hi, I'm Eric Sturdivant 👋
+# Cybersecurity | IAM | GRC | Security Operations
 
-**Aspiring SOC / Security Analyst | U.S. Navy Veteran (14 yrs) | 16+ years in HR, compliance & people-risk**
+**U.S. Navy veteran (14 years) | IT systems administration | Identity lifecycle | Compliance and risk**
 
-I'm moving into cybersecurity from a background that most analysts don't have: I've spent 16 years on the *people and policy* side of risk. I know how insider incidents start, how policies fail in practice, and how to get leadership to act. Now I'm building the technical skills to pair with it.
+I am an experienced IT and compliance professional transitioning into cybersecurity. My background includes Active Directory account administration, provisioning and deprovisioning, security groups, technical troubleshooting, policy development, investigations and audit readiness. I am pursuing Security+ and PenTest+ training; certifications are not yet claimed.
 
-📍 Metro Atlanta, GA · Open to U.S.-remote or hybrid/on-site near Atlanta
+## Target roles
+IAM Analyst · GRC / Security Compliance Analyst · IT Security Administrator · SOC / Cybersecurity Analyst
 
----
+## Portfolio
+| Project | Focus | Status |
+|---|---|---|
+| [Home SOC Lab](https://github.com/BillionaireE13/homelab-security-lab) | Monitoring, detections, network and web security labs | Lab execution and evidence pending |
+| [SOC Investigations](https://github.com/BillionaireE13/soc-investigation-writeups) | Alert triage, evidence analysis, response | Case templates; evidence pending |
+| [GRC and Identity Governance](https://github.com/BillionaireE13/grc-policy-templates) | Risk, controls, employee access lifecycle | Simulated assessment and templates |
 
-## 🎯 What I'm targeting
-- SOC Analyst (Tier 1) / Security Analyst
-- GRC / Compliance Analyst
-- Insider-risk and security-awareness roles
+## Professional strengths
+- Enterprise user account support, access administration and IT troubleshooting
+- HR compliance, employee lifecycle, investigations and operational risk
+- Process improvement, documentation and cross-functional leadership
+- U.S. Navy service and active Secret clearance (subject to verification)
 
-## 🧰 What I'm learning and building
-| Area | Status |
-|---|---|
-| Security+ fundamentals | Studying (exam not yet taken) |
-| SIEM & log analysis (Wazuh / Splunk) | Building a home lab |
-| MITRE ATT&CK, incident response | Writing case investigations |
-| NIST CSF / CIS Controls | Mapping policy templates |
-| Python scripting | Small security utilities |
+## Technical development
+Kali Linux, DNS, TCP/IP, Active Directory, OSINT, network analysis, web application security, SIEM, Python and PowerShell. See individual projects for verified versus planned work.
 
-## 📌 Featured projects
-- **[homelab-security-lab](https://github.com/BillionaireE13/homelab-security-lab)**: Home SOC lab: log ingestion, detections, and findings
-- **[soc-investigation-writeups](https://github.com/BillionaireE13/soc-investigation-writeups)**: Case walkthroughs mapped to MITRE ATT&CK
-- **[grc-policy-templates](https://github.com/BillionaireE13/grc-policy-templates)**: Incident response, acceptable use, and insider-risk templates mapped to NIST CSF
+## Education
+B.A. Human Resource Management · Certified ScrumMaster · Lean Six Sigma Green Belt · Kotter Change Model Certification · Google AI Professional Certificate
 
-## 🎓 Background
-- B.A., Human Resource Management: Park University
-- Certified ScrumMaster · Lean Six Sigma Green Belt · Kotter Change Model Certification · Google AI Professional Certificate
-- Cybersecurity training: Cyber Warrior course (completed), ACI Learning (in progress)
+Cybersecurity training: Cyber Warrior coursework and ACI Learning; Security+ and PenTest+ preparation.
 
-## 💡 Why HR + cyber?
-Most breaches involve a person: a phishing click, a misused account, an access that should have been revoked. I bring experience in access lifecycle, policy enforcement, investigations, and training, the human layer of security.
+Metro Atlanta, GA | Open to remote and suitable local opportunities; planning relocation to San Antonio, TX.
 
-## 📫 Contact
-- Email: ericsturdivant5@gmail.com
-- LinkedIn: [linkedin.com/in/eric-sturdivant](https://www.linkedin.com/in/eric-sturdivant/)
+[LinkedIn](https://www.linkedin.com/in/eric-sturdivant/)
 
----
-*Everything in my repos is original or fully sanitized. No employer data.*
+All lab work is authorized and isolated. No employer data or credentials. Illustrative scenarios are labeled; actual findings require evidence.
