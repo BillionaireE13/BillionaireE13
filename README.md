@@ -11,8 +11,13 @@ IAM Analyst · GRC / Security Compliance Analyst · IT Security Administrator ·
 | Project | Focus | Status |
 |---|---|---|
 | [Home SOC Lab](https://github.com/BillionaireE13/homelab-security-lab) | Monitoring, detections, network and web security labs | Lab execution and evidence pending |
-| [SOC Investigations](https://github.com/BillionaireE13/soc-investigation-writeups) | Alert triage, evidence analysis, response | Case templates; evidence pending |
+| [SOC Investigations](https://github.com/BillionaireE13/soc-investigation-writeups) | Alert triage, evidence analysis, response | Two completed guided investigations |
 | [GRC and Identity Governance](https://github.com/BillionaireE13/grc-policy-templates) | Risk, controls, employee access lifecycle | Simulated assessment and templates |
+
+## Featured SOC case studies
+- [Phishing email investigation](https://github.com/BillionaireE13/soc-investigation-writeups/blob/main/cases/001-phishing-email-investigation.md) — email authentication and escalation.
+- [Active Directory domain discovery](https://github.com/BillionaireE13/soc-investigation-writeups/blob/main/cases/002-active-directory-domain-discovery.md) — process ancestry, privileged activity and escalation.
+- [TryHackMe SOC L1 Alert Reporting](https://github.com/BillionaireE13/soc-investigation-writeups/blob/main/training/soc-l1-alert-reporting.md) — completed December 4, 2026; guided training, not a certification.
 
 ## Professional strengths
 - Enterprise user account support, access administration and IT troubleshooting
