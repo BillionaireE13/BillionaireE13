@@ -19,6 +19,8 @@ IAM Analyst · GRC / Security Compliance Analyst · IT Security Administrator ·
 - [Active Directory domain discovery](https://github.com/BillionaireE13/soc-investigation-writeups/blob/main/cases/002-active-directory-domain-discovery.md) — process ancestry, privileged activity and escalation.
 - [TryHackMe SOC L1 Alert Reporting](https://github.com/BillionaireE13/soc-investigation-writeups/blob/main/training/soc-l1-alert-reporting.md) — completed December 4, 2026; guided training, not a certification.
 
+- [TryHackMe SOC L1 Alert Triage](https://github.com/BillionaireE13/soc-investigation-writeups/blob/main/training/soc-l1-alert-triage.md) — completed; three validated simulated alert triage exercises.
+
 ## Professional strengths
 - Enterprise user account support, access administration and IT troubleshooting
 - HR compliance, employee lifecycle, investigations and operational risk
